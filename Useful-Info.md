@@ -7,3 +7,4 @@
 * In menu bar open _Project_ -> _Add Shared Project reference..._ **or** in _Solution Explorer_ open context menu of _Dependencies_
 [[img/addReff.png]]
 * Tick checkbox to the left of the name
+[[img/tickReference.png]]
